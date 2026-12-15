@@ -6,9 +6,11 @@ This repository brings together Geo documentation and agent tools and developing
 
 ## Start here
 
+- [Knowledge Commoning & Gardening Working Group](docs/working-group.md) - origins, knowledge-commoning practices, research foundations, related capabilities, transition context, and independent collaboration.
+
 - [Project map](docs/MAP.md) - how Knowledge Commons, the Garden, Toolkit, and Coordination OS relate; where to find earlier research and implementation lineage.
 
-- [Regen Knowledge Garden](docs/regen-knowledge-garden.md) - the Regen-specific knowledge environment and its current Geo entry point.
+- [Regen Knowledge Garden](docs/regen-knowledge-garden.md) - the earlier Regen-focused gardening exploration and its planning-stage GeoBrowser space.
 
 - [Geo documentation and tooling](docs/geo/README.md) - guidance for the shared Knowledge Commons space on Geo and its operating procedures.
 
@@ -18,10 +20,10 @@ This repository brings together Geo documentation and agent tools and developing
 
 | Part | Scope |
 | --- | --- |
-| [Knowledge Commons on Geo](https://www.geobrowser.io/space/bd727a6ad6ec4a058f681ea9002a1fbf) | A shared space for knowledge-commoning practice and reusable semantic structures. It is intended to support other communities, not contain their entire knowledge environments. |
-| [Regen Knowledge Garden](docs/regen-knowledge-garden.md) | The wider Regen-specific effort to find, connect, cultivate, review, and use knowledge from different sources. Its [Geo space](https://www.geobrowser.io/space/b818ec4b89d949d88342249e3c649cd0) is one current surface, not the whole Garden. |
-| [Regen Toolkit](https://github.com/regen-coordination/regen-toolkit) | A separate public educational and practical knowledge product. Its material may inform the Garden. |
-| [Regen Coordination OS](https://github.com/regen-coordination/regen-coordination-os) | A separate organizational coordination and memory project. Selected learning may inform the Garden without merging the projects. |
+| [Knowledge Commons on Geo](https://www.geobrowser.io/space/bd727a6ad6ec4a058f681ea9002a1fbf) | A shared space intended for knowledge-commoning practice and reusable semantic structures, not to contain other communities' entire knowledge environments. Check current contents and access with its stewards. |
+| [Regen Knowledge Garden](docs/regen-knowledge-garden.md) | An explored Regen-focused gardening and source-system mapping concept. Its linked GeoBrowser space was planning-stage; no curated Garden or ongoing collective implementation is claimed. Future work would require separate stewardship and decisions. |
+| [Regen Toolkit](https://github.com/regen-coordination/regen-toolkit) | A separate public educational and practical knowledge product. Its material may inform related independently stewarded gardening practices. |
+| [Regen Coordination OS](https://github.com/regen-coordination/regen-coordination-os) | A separate organizational coordination and memory project. Selected learning may inform independently stewarded knowledge-gardening practices without merging the projects. |
 
 This naming also keeps Regen Commons, a separate initiative, distinct from the Regen Knowledge Commons workstream described here.
 
@@ -40,13 +42,15 @@ These tracks are related, but they are not one ratified or fully deployed archit
 
 The ingestion pilot and KMS proposal make different architectural assumptions. Their relationship remains a design question. The ingestion implementation and runbooks are on main; KMS remains confined to its proposal branch with publication disabled.
 
+Knowledge promotion requires two distinct affirmative human approvals of the exact revision and scope; see [AGENTS.md](AGENTS.md) and the [object-review runbook](docs/runbooks/object-reviews.md). Code and documentation merges, model agreement, and Integrity scores do not replace approval.
+
 ## Working principles
 
 - Sources and stewardship matter. A source system is more than a link; preserve attribution, context, reuse boundaries, and a way to correct mistakes.
 
 - Visibility is not approval. Raw, AI-assisted, source-linked, and human-reviewed material are different states. A public graph entry is not automatically accepted knowledge.
 
-- The repository is a map, not the Garden. This documentation should help people find the work, not duplicate a growing registry of people, projects, source systems, and ideas.
+- This repository's orientation pages are a map of the work, not an operational Garden or a growing registry of people, projects, source systems, and ideas.
 
 - Keep projects distinct and connected. Shared learning and interoperable tools do not require a single repository, ontology, or storage system.
 
@@ -80,6 +84,6 @@ bun run build
 
 `build` bundles the Worker without deploying. Geo's toolkit has its own dependencies and checks; root checks exclude `.agents/`. Read [AGENTS.md](AGENTS.md), the [architecture decisions](docs/architecture/0001-pilot-boundaries.md), and [local setup](docs/runbooks/first-deployment.md) before implementation or local execution. Use `bun run format` for Biome fixes, `bun run code:generate` after implementation edits, and `bun run ontology:generate` after changing canonical schemas.
 
-The [review index](reports/ingestion/INDEX.md) records editions and human feedback. See [object-review operations](docs/runbooks/object-reviews.md), [automatic delivery](docs/runbooks/automatic-review-delivery.md), [pre-Cloudflare handoff](docs/runbooks/pre-cloudflare-handoff.md), [deployment preflight](docs/runbooks/cloudflare-preflight.md), and [calibration worksheet](docs/runbooks/integrity-calibration.md). Hosted deployment, ontology ratification, and completed human calibration remain pending. Geo publication and submission remain disabled.
+The [review index](reports/ingestion/INDEX.md) records editions and human feedback. See [object-review operations](docs/runbooks/object-reviews.md), [automatic delivery](docs/runbooks/automatic-review-delivery.md), [pre-Cloudflare handoff](docs/runbooks/pre-cloudflare-handoff.md), [deployment preflight](docs/runbooks/cloudflare-preflight.md), and [calibration worksheet](docs/runbooks/integrity-calibration.md). At the October 30 checkpoint, hosted deployment, ontology ratification, and completed human calibration remained pending. Geo publication and submission remained disabled. No newer hosted availability or knowledge acceptance is established by this documentation update.
 
 The September [pilot selection](docs/research/2026-09-09-pilot-selection.md), [ontology candidate](docs/ontology/v1-candidate.md), [architecture research](docs/research/2026-09-08-v1-architecture.md), [discussion brief](docs/research/2026-09-08-discussion-brief.md), [cycle plan](docs/plans/2026-09-09-cycle-build-plan.md), and [first-deployment prompts](docs/plans/2026-09-09-first-deployment-prompts.md) preserve implementation context. Their changing choices and checkpoints are not fresh activation decisions.
