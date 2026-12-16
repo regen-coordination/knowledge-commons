@@ -1,16 +1,16 @@
 # Knowledge Commoning & Gardening Working Group
 
-*Dated overview — December 2026*
+*December 2026*
 
-**Shared direction:** Make regenerative knowledge easier to find, connect, use, and build upon — while helping communities develop and steward their own knowledge commons.
+Our aim was to make regenerative knowledge easier to find, connect and use while helping communities care for their own knowledge commons.
 
 ## 1. Purpose and origins
 
-Regenerative communities generate valuable knowledge through research, ecological practice, education, governance, funding and community organizing. Much remains scattered across independently maintained organizations, conversations, repositories, documents, databases and media archives. Our explorations focused on making this knowledge more useful, connected, source-aware and capable of evolving: helping communities create, structure and steward their own knowledge, while making relevant research, practices and capabilities easier to discover across communities.
+A community might keep field observations in a spreadsheet, discuss funding in a forum and publish its methods in a guide. Someone trying to learn from that work has to piece the story together. We explored how people could connect those records, trace them back to their sources and ask for corrections.
 
-The Knowledge Commoning & Gardening Working Group originally formed under Regen Coordination and operated as a sovereign cell. Its activities brought together conceptual research, technical experimentation, knowledge gardening and exchanges between contributors developing complementary capabilities. In December 2026, the group aligned on a concluding documentation and research-preservation effort. This overview provides an enduring entry point into the work, its intellectual foundations, practical applications and related independent initiatives. Each retains its own stewardship; links help readers discover complementary work rather than imply a unified architecture or collective ownership.
+The Knowledge Commoning & Gardening Working Group formed under Regen Coordination and operated as a sovereign cell. We brought together research, technical experiments and knowledge gardening. In December 2026, we agreed to document the work as the group’s coordinated activity came to a close. The projects below have their own stewards and can continue independently.
 
-**Explore the work:** [Understand the practices](#2-knowledge-commoning-and-gardening) · [Explore the research](#4-research-foundations-and-lineage) · [Inspect technical work](#5-inspect-the-work) · [Connect with related work](#6-the-wider-ecosystem-and-emerging-opportunities). See also [existing resources and community applications](#3-explore-the-existing-work) and the [project map](MAP.md).
+[Practices](#2-knowledge-commoning-and-gardening) · [Resources and projects](#3-explore-the-existing-work) · [Research history](#4-research-foundations-and-lineage) · [Technical work](#5-inspect-the-work) · [Related work](#6-the-wider-ecosystem-and-emerging-opportunities) · [Corrections and collaboration](#7-corrections-and-independent-collaboration)
 
 ## 2. Knowledge commoning and gardening
 
@@ -27,9 +27,9 @@ Six complementary practices informed our explorations:
 - **Make useful:** Develop explanations, research maps, comparisons, learning pathways and practical guidance.
 - **Learn and maintain:** Preserve implementation experience, failures, adaptations and emerging questions.
 
-An organization may maintain an interlinked, revisable wiki to preserve its history, decisions, roles, relationships and lessons. Researchers may organize publications, observations, methods and evidence around a scientific or ecological question. Communities may garden knowledge around their own local needs, projects and conditions, with public or permissioned access as appropriate. Wider discovery can help them find relevant methods, evidence and collaborators; where appropriate, contextualized contributions, corrections and implementation lessons can in turn enrich what others are able to learn and build upon. This exchange does not require one platform or ontology. AI can assist discovery, extraction, classification and synthesis; human judgment, appropriate review and community-controlled publication boundaries remain essential.
+An organization might use a wiki to preserve its decisions and lessons. Researchers might connect observations, methods and evidence around an ecological question. In each case, the community decides who can see the records and what others may reuse. AI can help find and organize material. People still need to check it and decide what to share.
 
-A useful discovery approach is to map widely and lightly, then garden selected niches deeply where useful. For example, an agroforestry or ecological-monitoring researcher could identify a few relevant source systems, trace their stewards, methods, observations and evidence, and develop a useful, reviewable collection around a real question. The same practices can support organizational history and learning.
+One approach is to map broadly, then tend a small collection in depth. For example, an agroforestry researcher could ask which trees survived a dry season. A useful collection would connect field observations to planting dates and monitoring methods, credit the people who kept the records and explain what each comparison can show.
 
 The practical test is whether people can find relevant knowledge, understand its context, act with better information and contribute what they learn. Care, participation, reciprocity and respect for source systems matter more than the amount of material collected.
 
@@ -55,19 +55,19 @@ Further conceptual and practical reading includes [Hess and Ostrom's *Understand
 | [Regen Knowledge Commons](https://github.com/regen-coordination/knowledge-commons) | Research preservation, ingestion/evidence/review pilot and Geo tooling. |
 | [Knowledge Commons on GeoBrowser](https://www.geobrowser.io/space/bd727a6ad6ec4a058f681ea9002a1fbf) | A shared GeoBrowser space intended for commoning practices and reusable knowledge structures; check current contents and access with its stewards. |
 | [Regen Knowledge Garden exploration](regen-knowledge-garden.md) | One Regen-focused gardening and source-system exploration among many possible gardens; its linked GeoBrowser space was planning-stage, not an operational curated Garden. |
-| [Regen Toolkit](https://github.com/regen-coordination/regen-toolkit) | Educational resources, practical methodologies and learning pathways. |
+| [Regen Toolkit](https://github.com/regen-coordination/regen-toolkit) | Practical guides and learning paths, including Knowledge Commons Builder. The reading list above links directly to the articles. |
 | [Org OS](https://github.com/regen-coordination/org-os-template) | Git-native organizational records, memory, registries, agent skills and federation-oriented work. |
 | [Toolkit Framework](https://github.com/regen-coordination/org-os-template/tree/main/packages/toolkit-framework) | Portable knowledge-management structures informed by earlier research. |
-| [Org OS KMS](https://github.com/regen-coordination/org-os-template/tree/main/packages/org-os-kms) | Optional Org OS knowledge-management integration, distinct from the Commons KMS proposal. |
+| [Org OS KMS](https://github.com/regen-coordination/org-os-template/tree/main/packages/org-os-kms) | An optional integration still in development. The Commons KMS proposal is a separate experiment. |
 | [Regen Coordination OS](https://github.com/regen-coordination/regen-coordination-os) | Related organizational memory, operational coordination and shared capabilities. |
 
-Organizational knowledge gardening is one practical application of these explorations. Organizations can adapt source-aware practices to their own history, records, ideation, proposals, projects and governance-related workflows, with public and permissioned knowledge layers appropriate to their communities. Such work can offer opportunities for reciprocal learning and adaptation. Related portal and federation-mapping explorations consider indexing records, feeds, knowledge and impact-related information from distinct sources. Current access and specific technical integrations should be checked with the respective stewards.
+Organizations can use these practices for their own proposals, decisions and project histories. A public page might link to a decision while the underlying discussion stays private. Related experiments with portals and federation explore how communities could find one another’s published records and feeds. Check access and working integrations with each project’s stewards.
 
 See the [project map](MAP.md) for relationships and the [repository status](../README.md) for dated implementation and review evidence. Each project’s own documentation provides the best route to its current capabilities and limitations.
 
 ## 4. Research foundations and lineage
 
-A major intellectual contribution was the July 2026 *Regen Knowledge Commons Toolkit — Master Architecture & Review Draft*, authored by Matty Compost. The author credits substantial feedback from Durgadas (Regis Chapman) and guidance and inspiration from his [Coordination Structural Integrity Suite](https://github.com/coordination-structural-integrity-suite/suite) and [Frame Language](https://github.com/coordination-structural-integrity-suite/suite/blob/main/tensegrity-suite/overview/frame-language-foundational-vocabulary-specification-1_0_0.md) work. The author also acknowledges Rathermercurial, Afolabi Aiyeloja, Heenal and Coi for their wider collaborative contributions.
+In July 2026, Matty Compost wrote the *Master Architecture & Review Draft* for the Regen Knowledge Commons Toolkit. The author credits substantial feedback from Durgadas (Regis Chapman) and guidance and inspiration from his [Coordination Structural Integrity Suite](https://github.com/coordination-structural-integrity-suite/suite) and [Frame Language](https://github.com/coordination-structural-integrity-suite/suite/blob/main/tensegrity-suite/overview/frame-language-foundational-vocabulary-specification-1_0_0.md) work. The author also acknowledges Rathermercurial, Afolabi Aiyeloja, Heenal and Coi for their wider collaborative contributions.
 
 The master preserves the problem framing, theory of change, ten-layer conceptual architecture, source-system strategy, knowledge lifecycle, review and public-use models, commons governance and implementation learning. It is historical working research rather than a ratified ontology, standards assessment or complete specification for related implementations. The wider July handoff also preserves discovery research, provisional resource collections and thematic annexes covering source systems, projects, methods and research leads; these are useful inputs to further gardening, not a reviewed master database.
 
@@ -78,26 +78,26 @@ The master preserves the problem framing, theory of change, ten-layer conceptual
 
 The research and implementation influenced one another over time. These records do not establish full implementation or conformance with the master architecture.
 
-The July 2026 master is preserved in a source archive. The intended public edition contains master sections 0–26 only; separately marked working notes outside the master are preserved separately. The author has selected MIT for his original material in the intended public edition; the artifact and provenance index are pending preparation, content/rights review and publication checks. The wider July packet is separately stewarded; access to any public source artifact does not itself provide access to the full packet.
+The July 2026 master remains in a source archive. The proposed public edition covers sections 0–26. Both the draft and its provenance index await preparation, rights review and publication checks. Matty has selected MIT for his original material in that edition. The working notes and wider handoff packet remain separate. The June draft and July integration records linked above are available now.
 
 ## 5. Inspect the work
 
 - **Commoning and semantic infrastructure:** [Craft principles](geo/commoning.md), [Geo documentation](geo/README.md) and the [dated ontology checkpoint](geo/ontology.md).
-- **Ingestion, evidence and review:** [repository status](../README.md), [local setup](runbooks/first-deployment.md) and [object-review runbook](runbooks/object-reviews.md). At the October 30 checkpoint, the pilot was merged and locally verified, hosted access and human knowledge acceptance were unconfirmed or pending, and Geo publication was disabled.
-- **Implementation evidence and correction:** [ingestion review index](../reports/ingestion/INDEX.md) and [topic-356 scoped correction](../reports/ingestion/corrections/2026-10-29-topic-356-classification-correction.md). Inspectable processing/review records, not accepted knowledge or a hosted demo.
+- **Ingestion, evidence and review:** [October 30, 2026 checkpoint](../README.md#development-status---30-october-2026), [local setup](runbooks/first-deployment.md) and [object-review runbook](runbooks/object-reviews.md). The team verified the merged pilot locally. Hosted access was unconfirmed, human approval was pending and the pilot could not submit or publish to Geo.
+- **Implementation evidence and correction:** [ingestion review index](../reports/ingestion/INDEX.md) and [topic-356 scoped correction](../reports/ingestion/corrections/2026-10-29-topic-356-classification-correction.md). The correction changed one claim. It records an offer to help and an expectation about future changes. That revision still needs human review.
 - **Portable infrastructure:** [Toolkit Framework](https://github.com/regen-coordination/org-os-template/tree/main/packages/toolkit-framework), [Org OS KMS](https://github.com/regen-coordination/org-os-template/tree/main/packages/org-os-kms), [December KMS guide](https://github.com/regen-coordination/org-os-template/blob/eb543812a9ec9567e6435c148053f63bcaa2b171/docs/KMS.md) and [generated AT Protocol Lexicons](https://github.com/regen-coordination/org-os-template/tree/eb543812a9ec9567e6435c148053f63bcaa2b171/packages/toolkit-framework/lexicons).
 - **Exploratory interoperability:** the separate, unmerged and publication-disabled Commons KMS proposal's [vendoring record](https://github.com/regen-coordination/knowledge-commons/blob/2c709ad60c3ba270325d229858ae4e342ddabd42/kms/packages/VENDORED.md) and [proposed crosswalk](https://github.com/regen-coordination/knowledge-commons/blob/2c709ad60c3ba270325d229858ae4e342ddabd42/kms/crosswalk/framework-to-geo-and-v1.yaml). These document proposed relationships, not a ratified ontology or demonstrated exchange.
-- **Research and Garden history:** the [project map](MAP.md), [Garden exploration](regen-knowledge-garden.md), and [July integration crosswalk](https://github.com/regen-coordination/regen-toolkit/blob/ff77d6ae26c30ef97bc2f27dd6d04589cfb8ffc4/docs/reports/2026-07-15-framework-masterdoc-crosswalk.md). Public source access remains subject to the source-publication checks.
+- **Research and Garden history:** the [project map](MAP.md), [Garden exploration](regen-knowledge-garden.md), and [July integration crosswalk](https://github.com/regen-coordination/regen-toolkit/blob/ff77d6ae26c30ef97bc2f27dd6d04589cfb8ffc4/docs/reports/2026-07-15-framework-masterdoc-crosswalk.md). The [July master](#4-research-foundations-and-lineage) is still awaiting publication checks.
 
 ## 6. The wider ecosystem and emerging opportunities
 
 Related peer practices and contributor capabilities include:
 
-- [SuperBenefit Knowledge Base](https://github.com/superbenefit/knowledge-base) and [public Knowledge Garden](https://knowledge.superbenefit.org/) — collaborative knowledge development and selective publishing.
-- [Simon Grant's requirements for a living knowledge commons wiki](https://wiki.simongrant.org/doku.php/wiki:requirements-commons) — page structures, semantic relationships, revision and stewardship.
-- [KOI](https://github.com/DynamicalSystemsGroup/koi) — knowledge organization and interoperability across systems.
-- [Weave](https://github.com/regen-commons/weave) — independently stewarded Regen Commons work on initiatives, needs, offers and partner discovery. Its [research digest](https://github.com/regen-commons/weave/blob/67d75b623774d11d9dc1ce4b4a9e7a21e25ba80c/docs/platform/06-research-digest.md) references the Knowledge Commons repository as a research input.
-- [Green Goods](https://greengoods.app/) — practical regenerative coordination infrastructure with publicly documented concepts, personas and lifecycle information relevant to semantic mapping. See the [ontology reference](https://docs.greengoods.app/reference/ontology).
+- [SuperBenefit Knowledge Base](https://github.com/superbenefit/knowledge-base) and [public Knowledge Garden](https://knowledge.superbenefit.org/) support collaborative knowledge development and selective publishing.
+- [Simon Grant's requirements for a living knowledge commons wiki](https://wiki.simongrant.org/doku.php/wiki:requirements-commons) cover page structures, semantic relationships, revision and stewardship.
+- [KOI](https://github.com/DynamicalSystemsGroup/koi) (Knowledge Organization Infrastructure) explores how systems can exchange knowledge.
+- [Weave](https://github.com/regen-commons/weave) is an independent Regen Commons project focused on initiatives, needs, offers and partner discovery. Its [research digest](https://github.com/regen-commons/weave/blob/67d75b623774d11d9dc1ce4b4a9e7a21e25ba80c/docs/platform/06-research-digest.md) references the Knowledge Commons repository as a research input.
+- [Green Goods](https://greengoods.app/) documents the concepts, people and stages involved in regenerative work. See its [ontology reference](https://docs.greengoods.app/reference/ontology).
 
 Other relevant explorations span organizational portals, cross-network indexing, ecological knowledge, AI-assisted research and community curation.
 
@@ -115,6 +115,6 @@ A cross-link, a one-time exchange and a maintained integration represent differe
 
 ## 7. Corrections and independent collaboration
 
-This dated record preserves the group's inquiry and connects related work as coordinated working-group activity concludes. Each project retains its own stewardship and contribution process. Corrections are welcome through [Knowledge Commons issues](https://github.com/regen-coordination/knowledge-commons/issues) or the relevant project's own review route. A complementary Hub post and individual reflections may later help readers explore the wider field and find collaborators. Useful contributions include corrections, relevant research and source-system leads, documented applications and implementation lessons, or concrete opportunities for reciprocal learning.
+For a correction to this record, [open a Knowledge Commons issue](https://github.com/regen-coordination/knowledge-commons/issues). Link the passage, suggest a change and include a source you can share. For work on a related project, follow its contribution guide.
 
-The aim is to make knowledge and capabilities easier to understand, use and build upon, without centralizing the work or prescribing how others must continue it.
+If you want to collaborate, start with a question, a source you know well or a lesson from trying one of these practices. Say what you can contribute, what help you need and who can decide how to use the material.
