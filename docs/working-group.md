@@ -78,7 +78,7 @@ The master preserves the problem framing, theory of change, ten-layer conceptual
 
 The research and implementation influenced one another over time. These records do not establish full implementation or conformance with the master architecture.
 
-The July 2026 master remains in a source archive. The proposed public edition covers sections 0–26. Both the draft and its provenance index await preparation, rights review and publication checks. Matty has selected MIT for his original material in that edition. The working notes and wider handoff packet remain separate. The June draft and July integration records linked above are available now.
+The [July 2026 research source index](research/july-2026/README.md) links the preserved master (sections 0–26), explains its provenance and MIT reuse terms for Matty's original material, and links earlier research, July integration records and the Framework and Org OS implementations so readers can compare the original with its technical distillations. Third-party material retains its own terms. The supplementary working notes and wider handoff packet remain separate.
 
 ## 5. Inspect the work
 
@@ -87,7 +87,7 @@ The July 2026 master remains in a source archive. The proposed public edition co
 - **Implementation evidence and correction:** [ingestion review index](../reports/ingestion/INDEX.md) and [topic-356 scoped correction](../reports/ingestion/corrections/2026-10-29-topic-356-classification-correction.md). The correction changed one claim. It records an offer to help and an expectation about future changes. That revision still needs human review.
 - **Portable infrastructure:** [Toolkit Framework](https://github.com/regen-coordination/org-os-template/tree/main/packages/toolkit-framework), [Org OS KMS](https://github.com/regen-coordination/org-os-template/tree/main/packages/org-os-kms), [December KMS guide](https://github.com/regen-coordination/org-os-template/blob/eb543812a9ec9567e6435c148053f63bcaa2b171/docs/KMS.md) and [generated AT Protocol Lexicons](https://github.com/regen-coordination/org-os-template/tree/eb543812a9ec9567e6435c148053f63bcaa2b171/packages/toolkit-framework/lexicons).
 - **Exploratory interoperability:** the separate, unmerged and publication-disabled Commons KMS proposal's [vendoring record](https://github.com/regen-coordination/knowledge-commons/blob/2c709ad60c3ba270325d229858ae4e342ddabd42/kms/packages/VENDORED.md) and [proposed crosswalk](https://github.com/regen-coordination/knowledge-commons/blob/2c709ad60c3ba270325d229858ae4e342ddabd42/kms/crosswalk/framework-to-geo-and-v1.yaml). These document proposed relationships, not a ratified ontology or demonstrated exchange.
-- **Research and Garden history:** the [project map](MAP.md), [Garden exploration](regen-knowledge-garden.md), and [July integration crosswalk](https://github.com/regen-coordination/regen-toolkit/blob/ff77d6ae26c30ef97bc2f27dd6d04589cfb8ffc4/docs/reports/2026-07-15-framework-masterdoc-crosswalk.md). The [July master](#4-research-foundations-and-lineage) is still awaiting publication checks.
+- **Research and Garden history:** the [project map](MAP.md), [Garden exploration](regen-knowledge-garden.md), [July master and source index](research/july-2026/README.md), and [July integration crosswalk](https://github.com/regen-coordination/regen-toolkit/blob/ff77d6ae26c30ef97bc2f27dd6d04589cfb8ffc4/docs/reports/2026-07-15-framework-masterdoc-crosswalk.md).
 
 ## 6. The wider ecosystem and emerging opportunities
 
