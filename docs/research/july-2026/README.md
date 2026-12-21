@@ -48,7 +48,9 @@ See section 0.11 of the original master for its audience-specific reading paths.
 
 The source was matched to the original stored Office file on 11 December 2026. We have not established that it is byte-identical to the particular file received during the July 14 intake.
 
-The author approved preservation of sections 0–26 only. The separately marked working notes and supplementary material outside the master are excluded and preserved in the original source archive. The historical text is unchanged. The publication and license notice at the start of the edition is new, not part of the July research. The boundary-only blank section-break paragraph and separator, unused external hyperlink relationships from the excluded block, and four embedded font files were removed; font family references remain. If Roboto Mono is not installed, a reader’s application may substitute another font and change table wrapping or page breaks. With Roboto Mono available, the historical pages matched the original in the December 16 rendering comparison. No additional historical text was excluded.
+Matty Compost approved sections 0–26 for this edition. Each section retains its numbered “Working notes for this section” subsection. The master ends at section 26.23. The separate block of supplementary notes that follows it remains in the original archive.
+
+The historical text is unchanged. The publication and license notice at the start of the edition is new. Preparing the file for publication removed a blank section break and separator at the cutoff, unused links from the excluded block and four embedded font files. The document still names the original fonts. With Roboto Mono available, the historical pages matched the original in the December 16 rendering comparison. A substitute font may change table wrapping and page breaks.
 
 ## Reuse and attribution
 
@@ -56,7 +58,9 @@ The author's original material in this edition is licensed under the [MIT Licens
 
 Third-party material retains its own rights and terms. The CSIS written specifications and Frame Language (copyright 2026 Regis Lloyd Chapman) are separately licensed [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/); see the upstream [LICENSE-SPEC](https://github.com/coordination-structural-integrity-suite/suite/blob/edc1bdde82db91db6d16b73cc4ea0c2e5cd9bd20/LICENSE-SPEC). The July research uses these concepts in Toolkit-specific review prompts, especially in sections 19 and 22. Any reproduced or adapted expression from those specifications remains subject to CC BY 4.0; the research does not assert conformance to the standards. Other third-party material retains its respective rights. MIT does not extend to the unpublished supplementary notes, the wider July packet or independently stewarded projects.
 
-**Suggested citation:** Compost, Matty. (2026). *Regen Knowledge Commons Toolkit — Master Architecture & Review Draft*. July 2026, master-only historical edition (sections 0–26). [Source index and artifact](./README.md).
+**Suggested citation**
+
+Compost, Matty. (2026). *Regen Knowledge Commons Toolkit, Master Architecture & Review Draft*. July 2026, master-only historical edition (sections 0–26). <https://github.com/regen-coordination/knowledge-commons/blob/0ddbae799057a38d71a5607705c9bd8ea5c67da7/docs/research/july-2026/Master_Draft_sections_0-26.docx>
 
 ## Technical follow-through and data boundaries
 
